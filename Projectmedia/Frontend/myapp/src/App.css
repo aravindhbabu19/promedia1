@@ -1443,23 +1443,6 @@ hr{
         margin-left: 140px;
     }
 }
-@media only screen and (width: 388px){
-  .mrg-img{
-        margin-left: 8px;
-    }
-    .mrg1-img{
-        margin-left: 8px;
-    }
-    .mrg-img1{
-        margin-left: 8px;
-    }
-    .mrg-img2{
-        margin-left: 8px;
-    }
-    .mrg-img3{
-        margin-left: 8px;
-    }
-}
 @media only screen and (width: 853px){
       .mrg-img{
         height: 550px;
